@@ -1,4 +1,4 @@
-# Personal Chatter
+# ASKIFY
 
 A local, open-source RAG chatbot: upload your own documents and chat with them, grounded in citations, across saved conversations. Runs entirely offline — no API keys, no data leaving your machine.
 
